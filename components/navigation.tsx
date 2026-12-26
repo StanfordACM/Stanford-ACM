@@ -8,6 +8,8 @@ const Sidebar = styled.aside`
   background-color: ${({ theme }) => theme.colors.black};
   width: 360px;
   height: 100%;
+  box-sizing: border-box;
+  overflow-y: auto;
   padding: 80px 0;
   font-family: ${({ theme }) => theme.fonts.mono};
 
@@ -144,6 +146,12 @@ export default function Navigation({ pageName }: { pageName: string }) {
         </NavigationLink>
         <NavigationLink selected={pageName === 'escapeRoom'} href="/escapeRoom">
           escape room
+        </NavigationLink>
+        <NavigationLink
+          selected={pageName === 'socialGames'}
+          href="/socialGames"
+        >
+          social games
         </NavigationLink>
         <NavigationLink selected={pageName === 'archive'} href="/archive">
           archive

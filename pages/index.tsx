@@ -157,6 +157,15 @@ export default function About() {
           <i>Operations start in Spring.</i>
         </Paragraph>
 
+        <SectionTitle href="/socialGames">Social Games</SectionTitle>
+        <Paragraph>
+          Join us for Blood on the Clocktower, puzzles, and card games. New
+          players are always welcome!
+        </Paragraph>
+        <Paragraph>
+          <i>We typically meet on Saturday nights in the Yost lounge.</i>
+        </Paragraph>
+
         <h2>Social Events</h2>
         <Paragraph>
           Fun social events throughout the year: board games, poker nights,
